@@ -7,7 +7,6 @@ aprendendo na prática através de projetos reais construídos em aula.
 
 ---
 
-## Tecnologias que estou aprendendo
 
 ## Tecnologias que estou aprendendo
 
